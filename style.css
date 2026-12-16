@@ -563,3 +563,19 @@ footer {
     z-index: 9999;
     box-shadow: 0 3px 10px #888;
 }
+.pickuptime {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
+.pickupdate {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+}
