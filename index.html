@@ -77,13 +77,20 @@
 
         <div class="vehicle-card">
             <img src="images/sedan.png" alt="Sedan">
-            <h3>sedan</h3>
+            <h3>sedan type</h3>
+            <h3>dzire,
+                ciaz
+            </h3>
             <p>Affordable city travel</p>
         </div>
 
         <div class="vehicle-card">
             <img src="images/suv.png" alt="SUV">
-            <h3>suv</h3>
+            <h3>suv type</h3>
+            <h3>innova crysta,
+                fortuner,
+                ertiga
+            </h3>
             <p>Comfortable group travel</p>
         </div>
 
@@ -129,8 +136,9 @@
 
         <select id="vehicle" required>
             <option value="">Select Vehicle</option>
-            <option>sedan</option>
-            <option>suv</option>
+            <option>sedan type</option>
+            <option>suv type</option>
+            <option>innova crysta</option>
             <option>BMW</option>
             <option>VELLFIRE</option>
             <option>Tempo Traveller</option>
@@ -144,8 +152,26 @@
             <option>Local Travel</option>
         </select>
 
+        <select id="paymentMethod" required>
+            <option value="">Select Payment Method</option>
+            <option>Cash</option>
+            <option>UPI</option>
+        </select>
+
+        <input type="date" id="pickupDate"
+            placeholder="Pickup Date" required>
+
+        <input type="time" id="pickupTime"
+            placeholder="Pickup Time" required>
+
+        <input type="text" id="pickupLocation"
+            placeholder="Pickup Location" required>
+
         <input type="text" id="destination"
             placeholder="Your Destination" required>
+
+        <input type="text" id="additionalInfo"
+            placeholder="Additional Information (Optional)">     
 
         <button type="submit" class="btn">
             Book on WhatsApp

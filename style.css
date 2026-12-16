@@ -394,7 +394,7 @@ section {
     margin-top: 25px;
 }
 
-.card {
+.card{
     background: white;
     padding: 30px;
     border-radius: 10px;
@@ -433,7 +433,7 @@ footer {
 }
 
 .vehicle-card {
-    background: white;
+    background: rgb(19, 19, 19);
     width: 260px;
     border-radius: 12px;
     overflow: hidden;

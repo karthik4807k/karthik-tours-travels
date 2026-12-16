@@ -24,11 +24,7 @@ bookingForm.addEventListener("submit", function(event) {
     }
 
     const message =
-        "Hello Karthik Tours & Travels! I want to book a taxi.\n" +
-        "Name: " + name + "\n" +
-        "Phone: " + phone + "\n" +
-        "Vehicle: " + vehicle + "\n" +
-        "Destination: " + destination;
+        `Hello Karthik Tours & Travels! I want to book a taxi.\nName: ${name}\nPhone: ${phone}\nVehicle: ${vehicle}\nPickup Location: ${document.getElementById("pickupLocation").value.trim()}\nDestination: ${destination}\nPickup Date: ${document.getElementById("pickupDate").value}\nPickup Time: ${document.getElementById("pickupTime").value}\nPayment Method: ${document.getElementById("paymentMethod").value}\nAdditional Information: ${document.getElementById("additionalInfo").value.trim()}`;
 
         const whatsappNumber = "9110422051"; 
 // Replace with your 10-digit mobile number after 91
